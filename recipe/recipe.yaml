@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: Markdown
-  version: "3.11.4"
+  version: "3.11.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | lower }}-${{ version }}.tar.gz
-  sha256: c911a757f33d64a2578bed2d20c57e007b2aedd8a67bceabd593b31143d54ead
+  sha256: 83f67474e06186dd2e60ff10c324dcdb90342479a83d9d16413b39ab3e4899d8
 
 build:
   number: 0
